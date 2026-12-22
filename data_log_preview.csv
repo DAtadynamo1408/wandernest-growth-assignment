@@ -1,0 +1,33 @@
+issue_no,file,issue,how_found,rows_affected,inr_affected,inr_basis,fix
+1,ad_spend_daily,Duplicate rows: same date + campaign + ad set exported twice (incl. copies that differ only in platform label or spaces),Count rows per date/campaign/ad set after trimming names,518,2308658,Spend that would have been double counted,Excluded; latest loaded copy kept
+2,ad_spend_daily,Spend billed in USD (all Google rows from 1 Oct 2026),currency = USD; Google CPC drops from ~₹8 to ~$0.09 in October,1586,12336416,Spend missing if USD were read as rupees,Converted with the monthly USD→INR rate in ref_fx_rate
+3,ad_spend_daily,Spend stored as text with ₹ symbol and thousands commas,spend contains characters other than digits and a dot,1002,4683439,Spend that would load as text / zero,"Symbols stripped, cast to number (wn_num)"
+4,ad_spend_daily,"Inconsistent platform labels (Facebook Ads, google)",Distinct platform values,2398,10931769,Spend split across wrong platform names,Mapped to Meta / Google via ref_platform_map
+5,ad_spend_daily,Campaign names with trailing spaces (break the join to leads),campaign <> trim(campaign),2500,11497942,Spend that would not match its leads,Trimmed
+6,ad_spend_daily,Negative impressions,impressions < 0,25,134450,Spend on rows with broken CTR,Sign flipped (abs); the CTR then matches the ad set norm
+7,ad_spend_daily,Days missing inside an ad set's active period (e.g. META_kerala_retarget 5–25 Jun),Calendar of each ad set vs its rows,21,,n/a (no spend recorded),"Kept as is: leads also stop on those days, so it was a pause, not lost data"
+8,ad_spend_daily,Unreadable date or spend,Parser returned nothing,0,,n/a,Excluded (shows up here the moment someone types a bad value)
+9,leads,"Test leads (lead_id WNTEST…, city = Test; each copies a real lead's phone and time)",lead_id pattern and city value,500,,n/a,Excluded
+10,leads,Same lead_id exported twice (often with the time in another format),Rows per lead_id,9000,3625200,Spend wrongly spread over fake leads (count × avg paid CPL),Excluded; latest loaded copy kept
+11,leads,"Repeat form submissions: same phone_hash again within 24 h (WN95… leads, 17 min after the first)",Gap between leads with the same phone_hash,6000,2416800,Spend wrongly spread over fake leads (count × avg paid CPL),Not counted as leads (bookings on them still count)
+12,leads,created_at in UTC (ends with Z) instead of IST,Values ending in Z; duplicate pairs differ by exactly 5h30,51924,,n/a,Converted to IST (+5:30); fixes the day for late-night leads
+13,leads,created_at written as DD/MM/YYYY with AM/PM,"Values containing ""/""; first part goes up to 31 so it is the day",86063,,n/a,Parsed as day/month/year
+14,leads,"Inconsistent platform labels (FB, Facebook, meta, Google Ads, google)",Distinct platform values,41232,,n/a,Mapped via ref_platform_map
+15,leads,"Paid lead with blank or ""(not set)"" UTM",Meta/Google lead with no utm_campaign or utm_adset,8635,7550416,Margin that cannot be credited to a campaign,"Kept as ""(no UTM) Meta/Google"" so platform totals stay right"
+16,leads,Renamed campaign in UTM (META_bali_static_offer_v2 from 10 Aug; spend file still uses the old name),UTM campaigns with no match in ad_spend,1854,860718,Margin that would lose its spend,Mapped back via ref_campaign_alias
+17,leads,"Destination spellings (UAE, Srinagar, Europe Tours, Indonesia - Bali, EUROPE, bali, ""Bali "")",Distinct lead_destination values,20008,,n/a,Mapped to the 12 destinations via ref_destination_map
+18,leads,"City spellings / old names (Bombay, BLR, Madras, Calcutta, Gurgaon, ""mumbai "")",Distinct city values,49012,,n/a,Mapped via ref_city_map
+19,leads,Blank city,city is empty,20735,,n/a,Labelled Unknown
+20,leads,Blank age band,age_band is empty,34371,,n/a,Labelled Unknown
+21,leads,"Stage written in different ways (CONNECTED, not reachable…)",Distinct stage values,21491,,n/a,"Lower-case, spaces → _"
+22,leads,CRM recorded zero Meta leads on days Meta still reported leads (CRM outage),Days with Meta spend and zero Meta CRM leads,2209,699645,Meta spend on those days (rows = leads Meta says it delivered),Not invented back; flagged. Meta CPL and ROAS for that month look worse than reality
+23,leads,Unreadable created_at or missing lead_id,Parser returned nothing,0,,n/a,Excluded
+24,bookings,Duplicate bookings (same booking_id twice),Rows per booking_id,150,3089339,Margin that would be double counted,Excluded
+25,bookings,Booking whose lead_id is not in the CRM,Left join bookings → leads,40,815444,Confirmed margin with no campaign,"Kept as ""(booking with no matching lead)"""
+26,bookings,Booking dated before its lead (mostly the year typed as 2025),booking_datetime < lead created_at,30,544226,Margin on these bookings,Margin kept (credited to the lead's date); left out of booking-lag stats
+27,bookings,Gross revenue typo (extra digits: margin < 1% of gross on a package),margin ÷ gross per booking,5,62929150,Fake GMV removed,Gross left out of GMV; margin kept
+28,bookings,Cancelled / refunded bookings with negative margin,status <> confirmed,1143,-24584230,Negative margin kept out of the margin total,Margin counts confirmed only; the loss is shown separately
+29,bookings,flight_only bookings (3% margin) mixed in with packages,product_type,1085,145421560,"GMV that inflates ""bookings"" (their margin is still counted)",Separate flight_only_bookings column; bookings = packages only
+30,bookings,Destination spellings,Distinct destination values,964,,n/a,Mapped via ref_destination_map
+31,bookings,"Booked lead still shows an old CRM stage (junk, not_reachable…)",Join bookings → lead stage,58,913186,Margin on these bookings,Counted as connected + quoted in the funnel
+32,all,Recent lead months still waiting for bookings,Lag distribution vs data cutoff (booking_maturity),82800,,n/a,Flagged on every row (is_month_complete) and in the dashboard banner

@@ -1,0 +1,77 @@
+priority,alert,platform,campaign_type,campaign,ad_set,destination,spend_total,roas_margin,cpl,cost_per_booking,ctr_l4w,ctr_p4w,ctr_change,cpl_l4w,cpl_p4w,cpl_change
+1,Losing money: ROAS 0.00,Meta,Meta instant form,META_thailand_leadform_instant,instant_form_broad,Thailand,697463,0.00,112,,0.0118,0.0114,0.035,111,108,0.028
+1,Losing money: ROAS 0.22,Meta,Meta prospecting video,META_rajasthan_tof_video,rajasthan_interest_travel,Rajasthan,1216189,0.22,346,42322,0.0120,0.0121,-0.008,318,361,-0.119
+1,Losing money: ROAS 0.30,Meta,Meta prospecting video,META_kerala_tof_video,kerala_interest_travel,Kerala,1364040,0.30,347,32804,0.0120,0.0120,0.000,348,362,-0.039
+1,Losing money: ROAS 0.33,Meta,Meta prospecting video,META_thailand_tof_video,thailand_interest_travel,Thailand,1281414,0.33,346,52608,0.0120,0.0119,0.008,357,341,0.047
+1,Losing money: ROAS 0.47,Meta,Meta prospecting video,META_rajasthan_tof_video,rajasthan_broad_25-44,Rajasthan,1265344,0.47,318,17887,0.0116,0.0119,-0.025,330,296,0.115
+1,Losing money: ROAS 0.47,Meta,Meta static offer,META_rajasthan_static_offer,rajasthan_broad_all,Rajasthan,1267086,0.47,291,21411,0.0122,0.0124,-0.016,284,280,0.014
+1,Losing money: ROAS 0.49,Meta,Meta prospecting video,META_ladakh_tof_video,ladakh_interest_travel,Ladakh,1394894,0.49,336,22313,0.0118,0.0121,-0.025,366,374,-0.021
+1,Losing money: ROAS 0.52,Meta,Meta prospecting video,META_kerala_tof_video,kerala_broad_25-44,Kerala,1398281,0.52,319,22894,0.0120,0.0119,0.008,320,307,0.042
+1,Losing money: ROAS 0.53,Meta,Meta prospecting video,META_thailand_tof_video,thailand_broad_25-44,Thailand,1216854,0.53,313,25726,0.0120,0.0119,0.008,304,289,0.052
+1,Losing money: ROAS 0.66,Meta,Meta static offer,META_kerala_static_offer,kerala_broad_all,Kerala,1406628,0.66,297,17357,0.0120,0.0121,-0.008,314,279,0.125
+1,Losing money: ROAS 0.67,Meta,Meta static offer,META_thailand_static_offer,thailand_broad_all,Thailand,1275219,0.67,294,23526,0.0120,0.0118,0.017,293,289,0.014
+1,Losing money: ROAS 0.69,Google,Google search,GGL_rajasthan_search,rajasthan_package_broad,Rajasthan,1814628,0.69,584,14447,0.0523,0.0545,-0.040,610,610,0.000
+1,Losing money: ROAS 0.70,Meta,Meta prospecting video,META_kashmir_tof_video,kashmir_interest_travel,Kashmir,1458212,0.70,345,22179,0.0117,0.0118,-0.008,337,362,-0.069
+1,Losing money: ROAS 0.73,Google,Google search,GGL_thailand_search,thailand_package_broad,Thailand,1745964,0.73,546,18544,0.0558,0.0551,0.013,602,682,-0.117
+1,Losing money: ROAS 0.74,Meta,Meta prospecting video,META_singapore_tof_video,singapore_interest_travel,Singapore,1237879,0.74,358,33558,0.0116,0.0120,-0.033,338,312,0.083
+1,Losing money: ROAS 0.75,Meta,Meta prospecting video,META_bali_tof_video,bali_interest_travel,Bali,1476795,0.75,346,26814,0.0121,0.0117,0.034,346,350,-0.011
+1,Losing money: ROAS 0.77,Meta,Meta prospecting video,META_dubai_tof_video,dubai_interest_travel,Dubai,1257620,0.77,348,23224,0.0121,0.0120,0.008,316,329,-0.040
+1,Losing money: ROAS 0.77,Meta,Meta prospecting video,META_ladakh_tof_video,ladakh_broad_25-44,Ladakh,1326349,0.77,309,12279,0.0121,0.0116,0.043,314,325,-0.034
+1,Losing money: ROAS 0.79,Meta,Meta prospecting video,META_vietnam_tof_video,vietnam_interest_travel,Vietnam,1212075,0.79,354,30015,0.0122,0.0120,0.017,330,346,-0.046
+1,Losing money: ROAS 0.84,Meta,Meta static offer,META_ladakh_static_offer,ladakh_broad_all,Ladakh,1346201,0.84,296,13558,0.0119,0.0118,0.008,307,289,0.062
+1,Losing money: ROAS 0.96,Meta,Meta prospecting video,META_europe_tof_video,europe_interest_travel,Europe,1538567,0.96,339,79336,0.0118,0.0121,-0.025,357,368,-0.030
+2,Creative fatigue: CTR -37% · CPL up 34%,Meta,Meta static offer,META_japan_static_offer,japan_broad_all,Japan,1424526,2.29,299,28369,0.0052,0.0083,-0.373,518,388,0.335
+3,"",Meta,Meta retargeting,META_rajasthan_retarget,rajasthan_site_visitors_30d,Rajasthan,1213258,1.02,514,8788,0.0119,0.0121,-0.017,514,456,0.127
+3,"",Meta,Meta static offer,META_dubai_static_offer,dubai_broad_all,Dubai,1283907,1.03,296,15490,0.0121,0.0120,0.008,300,289,0.038
+3,"",Meta,Meta prospecting video,META_maldives_tof_video,maldives_interest_travel,Maldives,1408125,1.06,352,30598,0.0124,0.0118,0.051,345,336,0.027
+3,"",Meta,Meta prospecting video,META_kashmir_tof_video,kashmir_broad_25-44,Kashmir,1521388,1.08,315,13087,0.0118,0.0119,-0.008,289,312,-0.074
+3,"",Google,Google PMax,GGL_europe_pmax,pmax_all,Europe,316791,1.09,379,14013,0.0554,0.0558,-0.007,447,465,-0.039
+3,"",Google,Google search,GGL_rajasthan_search,rajasthan_package_exact,Rajasthan,1766998,1.09,674,8753,0.0551,0.0543,0.015,717,709,0.011
+3,"",Meta,Meta static offer,META_kashmir_static_offer,kashmir_broad_all,Kashmir,1466530,1.09,299,14588,0.0121,0.0119,0.017,287,310,-0.074
+3,"",Google,Google search,GGL_kerala_search,kerala_package_broad,Kerala,1820620,1.11,572,11514,0.0552,0.0536,0.030,567,660,-0.141
+3,"",Google,Google search,GGL_ladakh_search,ladakh_package_broad,Ladakh,1853244,1.12,566,9370,0.0528,0.0550,-0.040,529,582,-0.091
+3,"",Meta,Meta prospecting video,META_vietnam_tof_video,vietnam_broad_25-44,Vietnam,1294184,1.19,325,21059,0.0118,0.0119,-0.008,301,328,-0.082
+3,"",Meta,Meta prospecting video,META_japan_tof_video,japan_interest_travel,Japan,1562796,1.20,343,52896,0.0121,0.0119,0.017,337,347,-0.029
+3,"",Google,Google search,GGL_kashmir_search,kashmir_package_broad,Kashmir,1992878,1.28,581,9847,0.0531,0.0539,-0.015,646,627,0.030
+3,"",Meta,Meta prospecting video,META_maldives_tof_video,maldives_broad_25-44,Maldives,1340297,1.30,312,24773,0.0122,0.0118,0.034,323,299,0.080
+3,"",Google,Google search,GGL_kerala_search,kerala_package_exact,Kerala,1884937,1.39,670,8538,0.0568,0.0549,0.035,684,707,-0.033
+3,"",Google,Google search,GGL_thailand_search,thailand_package_exact,Thailand,1747272,1.40,657,10871,0.0545,0.0538,0.013,684,771,-0.113
+3,"",Meta,Meta static offer,META_bali_static_offer,bali_broad_all,Bali,1412272,1.44,291,13895,0.0121,0.0116,0.043,281,280,0.004
+3,"",Meta,Meta prospecting video,META_singapore_tof_video,singapore_broad_25-44,Singapore,1294817,1.44,308,16182,0.0120,0.0122,-0.016,316,307,0.029
+3,"",Meta,Meta prospecting video,META_dubai_tof_video,dubai_broad_25-44,Dubai,1208963,1.44,308,13199,0.0124,0.0119,0.042,307,317,-0.032
+3,"",Meta,Meta static offer,META_vietnam_static_offer,vietnam_broad_all,Vietnam,1323442,1.47,309,17482,0.0120,0.0118,0.017,285,302,-0.056
+3,"",Meta,Meta prospecting video,META_bali_tof_video,bali_broad_25-44,Bali,1468822,1.54,313,12414,0.0119,0.0122,-0.025,314,331,-0.051
+3,"",Meta,Meta retargeting,META_kerala_retarget,kerala_site_visitors_30d,Kerala,1205370,1.55,491,7333,0.0116,0.0121,-0.041,568,549,0.035
+3,"",Meta,Meta retargeting,META_thailand_retarget,thailand_site_visitors_30d,Thailand,1259278,1.60,494,9571,0.0121,0.0119,0.017,499,480,0.040
+3,"",Google,Google search,GGL_singapore_search,singapore_package_broad,Singapore,1786290,1.77,569,13330,0.0537,0.0557,-0.036,667,597,0.117
+3,"",Google,Google search,GGL_vietnam_search,vietnam_package_broad,Vietnam,1797933,1.81,574,12888,0.0560,0.0527,0.063,650,584,0.113
+3,"",Meta,Meta prospecting video,META_japan_tof_video,japan_broad_25-44,Japan,1426122,1.82,316,28055,0.0121,0.0121,0.000,277,314,-0.118
+3,"",Google,Google search,GGL_dubai_search,dubai_package_broad,Dubai,1763375,1.85,570,8983,0.0541,0.0561,-0.036,662,629,0.052
+3,"",Meta,Meta static offer,META_singapore_static_offer,singapore_broad_all,Singapore,1267995,1.94,301,12393,0.0119,0.0118,0.008,313,315,-0.006
+3,"",Google,Google search,GGL_ladakh_search,ladakh_package_exact,Ladakh,1866581,1.94,652,5667,0.0535,0.0543,-0.015,724,737,-0.018
+3,"",Meta,Meta retargeting,META_ladakh_retarget,ladakh_site_visitors_30d,Ladakh,1316084,1.95,515,5517,0.0121,0.0120,0.008,425,571,-0.256
+3,"",Meta,Meta static offer,META_maldives_static_offer,maldives_broad_all,Maldives,1368967,2.21,297,16897,0.0117,0.0117,0.000,309,290,0.066
+3,"",Google,Google search,GGL_bali_search,bali_package_broad,Bali,2000853,2.22,589,9891,0.0559,0.0558,0.002,619,624,-0.008
+3,"",Meta,Meta prospecting video,META_europe_tof_video,europe_broad_25-44,Europe,1603290,2.33,317,30893,0.0117,0.0119,-0.017,303,291,0.041
+3,"",Google,Google search,GGL_kashmir_search,kashmir_package_exact,Kashmir,2002727,2.40,662,5834,0.0536,0.0556,-0.036,742,747,-0.007
+3,"",Google,Google search,GGL_dubai_search,dubai_package_exact,Dubai,1794036,2.51,665,6763,0.0558,0.0553,0.009,673,727,-0.074
+3,"",Google,Google search,GGL_singapore_search,singapore_package_exact,Singapore,1691052,2.56,650,8751,0.0558,0.0558,0.000,681,718,-0.052
+3,"",Meta,Meta retargeting,META_kashmir_retarget,kashmir_site_visitors_30d,Kashmir,1389772,2.59,483,5384,0.0119,0.0124,-0.040,489,483,0.012
+3,"",Google,Google search,GGL_vietnam_search,vietnam_package_exact,Vietnam,1756922,2.93,709,7669,0.0571,0.0545,0.048,705,802,-0.121
+3,"",Meta,Meta static offer,META_europe_static_offer,europe_broad_all,Europe,1519225,3.03,295,30937,0.0119,0.0121,-0.017,289,313,-0.077
+3,"",Meta,Meta retargeting,META_dubai_retarget,dubai_site_visitors_30d,Dubai,1226995,3.19,491,5551,0.0120,0.0121,-0.008,463,468,-0.011
+3,"",Google,Google search,GGL_europe_search,europe_package_broad,Europe,2071502,3.25,574,23924,0.0527,0.0563,-0.064,612,608,0.007
+3,"",Google,Google search,GGL_maldives_search,maldives_package_broad,Maldives,1985942,3.26,560,11428,0.0533,0.0546,-0.024,595,628,-0.053
+3,"",Meta,Meta retargeting,META_vietnam_retarget,vietnam_site_visitors_30d,Vietnam,1277704,3.28,506,6769,0.0119,0.0118,0.008,465,495,-0.061
+3,"",Google,Google search,GGL_bali_search,bali_package_exact,Bali,1985938,3.49,664,5895,0.0540,0.0545,-0.009,753,756,-0.004
+3,"",Meta,Meta retargeting,META_singapore_retarget,singapore_site_visitors_30d,Singapore,1273960,3.56,499,6978,0.0119,0.0119,0.000,468,522,-0.103
+3,"",Google,Google search,GGL_japan_search,japan_package_broad,Japan,2122557,3.61,571,18215,0.0540,0.0554,-0.025,635,577,0.101
+3,"",Google,Google search,GGL_maldives_search,maldives_package_exact,Maldives,1942653,3.87,687,9702,0.0532,0.0539,-0.013,771,726,0.062
+3,"",Meta,Meta retargeting,META_bali_retarget,bali_site_visitors_30d,Bali,1437001,4.06,477,4728,0.0120,0.0120,0.000,504,464,0.086
+3,"",Meta,Meta retargeting,META_maldives_retarget,maldives_site_visitors_30d,Maldives,1347383,4.25,511,8856,0.0116,0.0121,-0.041,507,457,0.109
+3,"",Meta,Meta static offer,META_japan_static_offer,japan_lookalike_1pct,Japan,1436285,4.29,339,13145,0.0116,0.0120,-0.033,332,341,-0.026
+3,"",Google,Google search,GGL_japan_search,japan_package_exact,Japan,2101786,5.59,676,10255,0.0549,0.0531,0.034,679,722,-0.060
+3,"",Meta,Meta retargeting,META_japan_retarget,japan_site_visitors_30d,Japan,1441435,5.84,491,11098,0.0119,0.0120,-0.008,488,487,0.002
+3,"",Google,Google search,GGL_europe_search,europe_package_exact,Europe,2153339,6.59,669,13603,0.0537,0.0545,-0.015,734,706,0.040
+3,"",Meta,Meta retargeting,META_europe_retarget,europe_site_visitors_30d,Europe,1525697,7.37,502,11457,0.0119,0.0121,-0.017,586,548,0.069
+3,"",Google,Google brand search,GGL_brand_search,brand_exact,Brand (all destinations),1847380,14.01,306,1641,0.0546,0.0546,0.000,310,333,-0.069
